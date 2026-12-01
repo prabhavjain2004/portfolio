@@ -21,7 +21,7 @@ export default function Hero() {
               <span className="absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75 motion-safe:animate-ping" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-green-400" />
             </span>
-            Open to full-time AI engineering roles
+            Currently shipping AI systems at Young Founders School
           </motion.p>
 
           <motion.h1
@@ -50,8 +50,8 @@ export default function Hero() {
             initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.55, duration: 0.8 }}
             className="mt-10 flex flex-wrap items-center gap-3"
           >
-            <a href="mailto:aadimate2004@gmail.com?subject=Opportunity%20for%20Prabhav" className="inline-flex min-h-12 items-center rounded-full bg-accent px-8 font-mono text-xs uppercase tracking-widest text-black transition-colors hover:bg-white">
-              Email me
+            <a href="mailto:aadimate2004@gmail.com?subject=Hello%20Prabhav" className="inline-flex min-h-12 items-center rounded-full bg-accent px-8 font-mono text-xs uppercase tracking-widest text-black transition-colors hover:bg-white">
+              Get in touch
             </a>
             <a href="/PrabhavResume.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center rounded-full border border-white/25 px-8 font-mono text-xs uppercase tracking-widest text-white transition-colors hover:border-white hover:bg-white/10">
               Resume ↓

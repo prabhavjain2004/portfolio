@@ -46,7 +46,7 @@ export default function Nav() {
           href="#contact"
           className="inline-flex min-h-11 items-center rounded-full bg-accent px-5 font-mono text-xs uppercase tracking-widest text-black transition-colors hover:bg-white"
         >
-          Hire me
+          Let&apos;s talk
         </a>
       </nav>
       <motion.div style={{ scaleX: progress }} className="h-px origin-left bg-accent" aria-hidden="true" />
