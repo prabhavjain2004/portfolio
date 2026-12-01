@@ -34,17 +34,12 @@ export function buildStructuredData() {
         familyName: "Jain",
         jobTitle: "Agentic AI Engineer",
         url: siteUrl,
-        image: `${siteUrl}/portrait.jpg`,
         description:
           "Agentic AI Engineer building production-grade multi-agent systems with LangGraph, RAG pipelines and full-stack architectures (NestJS, FastAPI, PostgreSQL, Redis).",
         address: {
           "@type": "PostalAddress",
           addressLocality: "Bengaluru",
           addressCountry: "IN",
-        },
-        worksFor: {
-          "@type": "Organization",
-          name: "Young Founders School",
         },
         alumniOf: {
           "@type": "CollegeOrUniversity",

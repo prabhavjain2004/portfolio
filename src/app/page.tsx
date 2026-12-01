@@ -1,5 +1,6 @@
 import CustomCursor from "@/components/CustomCursor";
 import Hero from "@/components/Hero";
+import Nav from "@/components/Nav";
 import About from "@/components/About";
 import HowIBuildAgents from "@/components/HowIBuildAgents";
 import Experience from "@/components/Experience";
@@ -10,9 +11,10 @@ import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
-    <main className="min-h-screen relative">
+    <main id="main" className="min-h-dvh relative">
       <div className="bg-noise" />
       <CustomCursor />
+      <Nav />
       
       <Hero />
       <About />

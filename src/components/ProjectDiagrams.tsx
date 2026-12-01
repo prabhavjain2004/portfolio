@@ -21,7 +21,7 @@ const Node = ({ x, y, width = 160, height = 50, title, subtitle, color = "var(--
       {title}
     </text>
     {subtitle && (
-      <text x={width / 2} y={height / 2 + 14} textAnchor="middle" fill="var(--diagram-text)" className="text-[10px] select-none uppercase tracking-tighter">
+      <text x={width / 2} y={height / 2 + 14} textAnchor="middle" fill="var(--diagram-text)" className="text-xs select-none uppercase tracking-tighter">
         {subtitle}
       </text>
     )}
@@ -37,7 +37,7 @@ export const AITrainingPlacementArchitecture = () => (
     
     {/* Tier 2 */}
     <rect x={40} y={110} width="600" height="150" rx="12" fill="none" stroke="var(--diagram-border)" strokeDasharray="4 4" />
-    <text x={50} y={130} fill="var(--diagram-text)" className="text-[10px] uppercase tracking-widest">LangGraph Agent Layer (8 Specialized Agents)</text>
+    <text x={50} y={130} fill="var(--diagram-text)" className="text-xs uppercase tracking-widest">LangGraph Agent Layer (8 Specialized Agents)</text>
     
     <g transform="translate(60, 150)">
       <Node x={0} y={0} width={135} height={40} title="Syllabus Parser" />
@@ -61,12 +61,12 @@ export const AITrainingPlacementArchitecture = () => (
     
     {/* Reliability loop */}
     <path d="M160 325 Q 40 325, 40 185 L 60 185" fill="none" stroke="var(--diagram-amber)" strokeDasharray="4 4" markerEnd="url(#arrowhead)" />
-    <text x={45} y={290} transform="rotate(-90 45 290)" fill="var(--diagram-amber)" className="text-[10px]">Retry & Recovery Logic</text>
+    <text x={45} y={290} transform="rotate(-90 45 290)" fill="var(--diagram-amber)" className="text-xs">Retry & Recovery Logic</text>
 
     {/* Infra Strip */}
     <g transform="translate(40, 420)">
       <rect width="600" height="60" rx="8" fill="#111" stroke="var(--diagram-border)" />
-      <text x={10} y={20} fill="var(--diagram-text)" className="text-[9px] uppercase tracking-widest">Infrastructure Layer (~50% NestJS Contribution)</text>
+      <text x={10} y={20} fill="var(--diagram-text)" className="text-xs uppercase tracking-widest">Infrastructure Layer (~50% NestJS Contribution)</text>
       <text x={60} y={40} fill="var(--diagram-text)" className="text-[12px]">BullMQ → Job Queues</text>
       <text x={230} y={40} fill="var(--diagram-text)" className="text-[12px]">Redis → Cache & Queue</text>
       <text x={400} y={40} fill="var(--diagram-text)" className="text-[12px]">PostgreSQL ↔ Audit Logs</text>
@@ -81,7 +81,7 @@ export const ResearchArchitecture = () => (
     
     {/* Left Panel - Supervisor-Worker Coordination */}
     <g transform="translate(20, 20)">
-      <text x={0} y={0} fill="var(--diagram-text)" className="text-[10px] uppercase tracking-widest">Supervisor Coordination</text>
+      <text x={0} y={0} fill="var(--diagram-text)" className="text-xs uppercase tracking-widest">Supervisor Coordination</text>
       <Node x={80} y={20} width={200} height={50} title="Supervisor Agent" subtitle="Coordinates specialized workers" color="var(--diagram-purple)" />
       
       <g transform="translate(0, 110)">
@@ -113,7 +113,7 @@ export const ResearchArchitecture = () => (
     
     {/* Right Panel - State-Machine Execution Flow */}
     <g transform="translate(420, 20)">
-      <text x={0} y={0} fill="var(--diagram-text)" className="text-[10px] uppercase tracking-widest">State-Machine & ReAct Loop</text>
+      <text x={0} y={0} fill="var(--diagram-text)" className="text-xs uppercase tracking-widest">State-Machine & ReAct Loop</text>
       
       {[
         { title: "TASK INITIALIZATION", sub: "Supervisor receives query" },
@@ -132,7 +132,7 @@ export const ResearchArchitecture = () => (
       
       {/* ReAct loop back */}
       <path d="M220 270 Q 250 270, 250 220 Q 250 170, 220 170" fill="none" stroke="var(--diagram-teal)" strokeDasharray="4 4" markerEnd="url(#arrowhead)" />
-      <text x={255} y={225} fill="var(--diagram-teal)" className="text-[9px]">Iterate until complete</text>
+      <text x={255} y={225} fill="var(--diagram-teal)" className="text-xs">Iterate until complete</text>
     </g>
   </svg>
 );
@@ -144,7 +144,7 @@ export const InterviewArchitecture = () => (
     {/* Layer 1: Live */}
     <g transform="translate(20, 20)">
       <rect width="460" height="140" rx="12" fill="none" stroke="var(--diagram-teal)" strokeDasharray="4 4" />
-      <text x={10} y={20} fill="var(--diagram-teal)" className="text-[10px] uppercase tracking-widest font-bold">Live Layer</text>
+      <text x={10} y={20} fill="var(--diagram-teal)" className="text-xs uppercase tracking-widest font-bold">Live Layer</text>
       
       <Node x={20} y={40} width={180} height={40} title="LiveInterviewer" subtitle="Gemini 2.5 Flash Native Audio" color="var(--diagram-teal)" />
       <Node x={220} y={40} width={120} height={40} title="Phase FSM" subtitle="warm_up → deep_dive" />
@@ -155,7 +155,7 @@ export const InterviewArchitecture = () => (
     {/* Layer 2: Logic */}
     <g transform="translate(20, 180)">
       <rect width="460" height="100" rx="12" fill="none" stroke="var(--diagram-purple)" strokeDasharray="4 4" />
-      <text x={10} y={20} fill="var(--diagram-purple)" className="text-[10px] uppercase tracking-widest font-bold">Logic Layer</text>
+      <text x={10} y={20} fill="var(--diagram-purple)" className="text-xs uppercase tracking-widest font-bold">Logic Layer</text>
       
       <Node x={20} y={40} width={180} height={50} title="AuditorAgent" subtitle="Zero LLM · asyncio.create_task()" color="var(--diagram-purple)" />
       <Node x={220} y={45} width={120} height={40} title="AuditorNote" subtitle="hesitation/metrics/flags" />
@@ -165,7 +165,7 @@ export const InterviewArchitecture = () => (
     {/* Layer 3: Coaching */}
     <g transform="translate(20, 300)">
       <rect width="460" height="160" rx="12" fill="none" stroke="var(--diagram-amber)" strokeDasharray="4 4" />
-      <text x={10} y={20} fill="var(--diagram-amber)" className="text-[10px] uppercase tracking-widest font-bold">Coaching Layer (Post-Interview)</text>
+      <text x={10} y={20} fill="var(--diagram-amber)" className="text-xs uppercase tracking-widest font-bold">Coaching Layer (Post-Interview)</text>
       
       <Node x={20} y={40} width={150} height={40} title="CoachAgent" subtitle="Gemini 2.5 Flash" color="var(--diagram-amber)" />
       <Node x={180} y={40} width={130} height={40} title="MirrorResult" subtitle="Resume vs Answer" />
@@ -175,14 +175,14 @@ export const InterviewArchitecture = () => (
 
     {/* Output Panel */}
     <g transform="translate(500, 20)">
-      <text x={0} y={0} fill="var(--diagram-text)" className="text-[10px] uppercase tracking-widest">User-Facing Surface</text>
+      <text x={0} y={0} fill="var(--diagram-text)" className="text-xs uppercase tracking-widest">User-Facing Surface</text>
       <Node x={0} y={20} width={160} height={100} title="Live Heatmap" subtitle="Real-time Auditor signals" color="var(--diagram-purple)" />
       <Node x={0} y={140} width={160} height={100} title="STAR Rewrites" subtitle="EliteScript generation" color="var(--diagram-amber)" />
       <Node x={0} y={260} width={160} height={100} title="Wellfound Report" subtitle="Post-interview analytics" color="var(--diagram-amber)" />
       
       <g transform="translate(0, 380)">
         {["Depth", "Clarity", "Consistency", "Solving", "Impact", "Fit"].map((cat, i) => (
-          <text key={cat} x={i % 2 * 80} y={Math.floor(i / 2) * 20} fill="var(--diagram-text)" className="text-[9px] uppercase">{cat}</text>
+          <text key={cat} x={i % 2 * 80} y={Math.floor(i / 2) * 20} fill="var(--diagram-text)" className="text-xs uppercase">{cat}</text>
         ))}
       </g>
     </g>
@@ -245,22 +245,22 @@ export const CDASArchitecture = () => (
 
       {/* Sandbox Splitting Flow Lines */}
       <path d="M 515 345 C 515 365, 457.5 365, 457.5 385" fill="none" stroke="var(--diagram-teal)" markerEnd="url(#arrowhead)" />
-      <text x="475" y="365" textAnchor="end" fill="var(--diagram-teal)" className="text-[8px] font-mono font-bold select-none">IF CHART</text>
+      <text x="475" y="365" textAnchor="end" fill="var(--diagram-teal)" className="text-xs font-mono font-bold select-none">IF CHART</text>
       
       <path d="M 585 345 C 585 365, 642.5 365, 642.5 385" fill="none" stroke="var(--diagram-amber)" markerEnd="url(#arrowhead)" />
-      <text x="625" y="365" textAnchor="start" fill="var(--diagram-amber)" className="text-[8px] font-mono font-bold select-none">IF TEXT</text>
+      <text x="625" y="365" textAnchor="start" fill="var(--diagram-amber)" className="text-xs font-mono font-bold select-none">IF TEXT</text>
 
       {/* Dynamic converged return flow to presentation */}
       <path d="M 457.5 430 C 457.5 448, 515 448, 515 460" fill="none" stroke="var(--diagram-teal)" markerEnd="url(#arrowhead)" />
-      <text x="470" y="448" textAnchor="end" fill="var(--diagram-teal)" className="text-[8px] font-mono select-none">Plotly JSON</text>
+      <text x="470" y="448" textAnchor="end" fill="var(--diagram-teal)" className="text-xs font-mono select-none">Plotly JSON</text>
 
       <path d="M 642.5 430 C 642.5 448, 585 448, 585 460" fill="none" stroke="var(--diagram-amber)" markerEnd="url(#arrowhead)" />
-      <text x="630" y="448" textAnchor="start" fill="var(--diagram-amber)" className="text-[8px] font-mono select-none">Clean Text</text>
+      <text x="630" y="448" textAnchor="start" fill="var(--diagram-amber)" className="text-xs font-mono select-none">Clean Text</text>
     </g>
 
     {/* Intersystem Link: Session Schema Injection */}
     <path d="M 285 322 C 375 322, 355 162, 445 162" fill="none" stroke="var(--diagram-purple)" strokeDasharray="4 4" markerEnd="url(#arrowhead)" />
-    <text x="360" y="240" textAnchor="middle" fill="var(--diagram-purple)" className="text-[9px] font-mono font-bold select-none bg-black px-1">
+    <text x="360" y="240" textAnchor="middle" fill="var(--diagram-purple)" className="text-xs font-mono font-bold select-none bg-black px-1">
       Inject Schema
     </text>
   </svg>

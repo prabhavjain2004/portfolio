@@ -12,7 +12,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified,
       changeFrequency: "monthly",
       priority: 1.0,
-      images: [`${siteUrl}/portrait.jpg`],
     },
     {
       url: `${siteUrl}/PrabhavResume.pdf`,

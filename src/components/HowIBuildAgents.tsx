@@ -59,7 +59,7 @@ const phases = [
 
 export default function HowIBuildAgents() {
   return (
-    <section className="py-32 px-6 md:px-12 border-t border-gray-900 selection:bg-accent selection:text-black">
+    <section id="process" className="py-32 px-6 md:px-12 border-t border-gray-900 selection:bg-accent selection:text-black">
       <div className="max-w-6xl mx-auto">
         
         <div className="max-w-2xl mb-16">
@@ -97,7 +97,7 @@ export default function HowIBuildAgents() {
               </div>
 
               <div className="border-t border-gray-900 pt-6 mt-4">
-                <span className="text-[10px] font-mono uppercase tracking-widest text-gray-400 block mb-3">Capabilities</span>
+                <span className="text-xs font-mono uppercase tracking-widest text-gray-400 block mb-3">Capabilities</span>
                 <ul className="space-y-2">
                   {phase.items.map((item, i) => (
                     <li key={i} className="text-xs font-mono text-gray-400 flex items-center gap-2">

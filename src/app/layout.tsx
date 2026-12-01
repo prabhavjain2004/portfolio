@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Inter, Instrument_Serif, Space_Mono } from "next/font/google";
 import "./globals.css";
 import { siteUrl } from "@/lib/site";
+import Providers from "@/components/Providers";
 import { buildStructuredData } from "@/lib/structuredData";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
@@ -98,7 +99,8 @@ export default function RootLayout({
       <body
         className={`${inter.variable} ${instrument.variable} ${spaceMono.variable} font-sans bg-black text-white antialiased md:cursor-none`}
       >
-        {children}
+        <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-100 focus:rounded-full focus:bg-accent focus:px-5 focus:py-3 focus:font-mono focus:text-xs focus:uppercase focus:text-black">Skip to content</a>
+        <Providers>{children}</Providers>
       </body>
     </html>
   );

@@ -1,7 +1,3 @@
-"use client";
-
-import { useRef, useState } from "react";
-
 const stats = [
   { value: "8+", label: "Specialized Agents" },
   { value: "8K+", label: "Users Designed For" },
@@ -10,78 +6,11 @@ const stats = [
 ];
 
 export default function About() {
-  const containerRef = useRef<HTMLDivElement>(null);
-  const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
-  const [isHovering, setIsHovering] = useState(false);
-
-  const handleMouseMove = (e: React.MouseEvent) => {
-    if (!containerRef.current) return;
-    const rect = containerRef.current.getBoundingClientRect();
-    setMousePos({
-      x: e.clientX - rect.left,
-      y: e.clientY - rect.top,
-    });
-  };
-
-  const handleTouchMove = (e: React.TouchEvent) => {
-    if (!containerRef.current) return;
-    const rect = containerRef.current.getBoundingClientRect();
-    const touch = e.touches[0];
-    setMousePos({
-      x: touch.clientX - rect.left,
-      y: touch.clientY - rect.top,
-    });
-  };
-
   return (
     <section id="about" className="py-32 px-6 md:px-12 border-t border-gray-900">
       <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-32">
         
         <div className="flex flex-col justify-between">
-          <div 
-            ref={containerRef}
-            onMouseMove={handleMouseMove}
-            onTouchMove={handleTouchMove}
-            onMouseEnter={() => setIsHovering(true)}
-            onMouseLeave={() => setIsHovering(false)}
-            onTouchStart={() => setIsHovering(true)}
-            onTouchEnd={() => setIsHovering(false)}
-            className="mb-12 relative w-full aspect-4/5 md:aspect-video lg:aspect-[3/4] overflow-hidden bg-[#050505] md:cursor-none rounded-3xl"
-          >
-            {/* The Grayscale Base */}
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img 
-              src="/portrait.jpg" 
-              alt="Portrait of Prabhav Jain, Agentic AI Engineer based in Bengaluru" 
-              width={434}
-              height={485}
-              fetchPriority="low"
-              className="object-cover w-full h-full filter grayscale contrast-125 opacity-60 mix-blend-luminosity pointer-events-none"
-            />
-
-            {/* The Colorful Overlay with Spotlight Mask */}
-            <div 
-              className="absolute inset-0 z-10 transition-opacity duration-300 pointer-events-none"
-              style={{
-                opacity: isHovering ? 1 : 0,
-                maskImage: `radial-gradient(circle 120px at ${mousePos.x}px ${mousePos.y}px, black 0%, transparent 100%)`,
-                WebkitMaskImage: `radial-gradient(circle 120px at ${mousePos.x}px ${mousePos.y}px, black 0%, transparent 100%)`,
-              }}
-            >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img 
-                src="/portrait.jpg" 
-                alt="" 
-                aria-hidden="true"
-                className="object-cover w-full h-full pointer-events-none"
-              />
-            </div>
-
-            <div className="absolute bottom-4 left-4 z-20 pointer-events-none">
-              <span className="text-[10px] font-mono text-white/50 uppercase tracking-widest">Fig 01. — Agentic Systems</span>
-            </div>
-          </div>
-
           <h2 className="text-xs font-mono uppercase tracking-widest text-accent mb-8">Foundation</h2>
           
           <p className="text-3xl md:text-5xl font-serif leading-tight tracking-tight text-white mb-8">
