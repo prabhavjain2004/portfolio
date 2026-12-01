@@ -102,7 +102,6 @@ export default function Projects() {
           }}
           onBlur={() => setHoveredId(null)}
           style={{ opacity: dimmed ? 0.18 : 1 }}
-          data-cursor="small"
           className="work-row group relative w-full flex items-baseline gap-5 md:gap-10 py-8 md:py-10 border-t border-gray-900 text-left transition-opacity duration-300 focus-visible:outline-none"
         >
           <span className="absolute top-0 left-0 h-px w-full bg-accent origin-left scale-x-0 group-hover:scale-x-100 group-focus-visible:scale-x-100 transition-transform duration-700 ease-out" />

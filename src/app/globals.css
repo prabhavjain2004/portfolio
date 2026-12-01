@@ -61,11 +61,6 @@ section[id] {
 .agent-flow { animation: flow 0.9s linear infinite; }
 @keyframes flow { to { stroke-dashoffset: -10; } }
 
-/* Custom cursor only for real pointer devices */
-@media (hover: hover) and (pointer: fine) {
-  html.has-custom-cursor, html.has-custom-cursor * { cursor: none !important; }
-}
-
 :focus-visible { outline: 2px solid #FF3E00; outline-offset: 3px; }
 
 @media (prefers-reduced-motion: reduce) {
