@@ -1,0 +1,24 @@
+# Prabhav Jain
+
+> Agentic AI Engineer based in Bengaluru, India. Builds production-grade multi-agent systems, RAG pipelines and stateful LLM workflows (LangGraph, LangChain, FastAPI, NestJS, PostgreSQL, Redis).
+
+- Website: https://www.prabhavjain.tech
+- Resume (PDF): https://www.prabhavjain.tech/PrabhavResume.pdf
+- GitHub: https://github.com/prabhavjain2004
+- LinkedIn: https://www.linkedin.com/in/prabhavjain2004
+
+## Current role
+- AI Generalist Intern, Young Founders School (Jul 2026 – present)
+
+## Experience
+- Agentic AI Engineer Intern, AegisOps Techlabs (Nov 2025 – Apr 2026): multi-agent AI Ops system on LangGraph, FastAPI + SSE, pgvector RAG, Langfuse observability.
+- AI Engineer Intern, TapNex (NexGen FC) (Jul 2025 – Nov 2025): shipped 4 production platforms as sole engineer.
+
+## Education
+- B.Tech CSE (AIML), Jain (Deemed-to-be University), 2023 – present
+
+## Selected projects
+- AI Training and Placement: 8 specialized agents for an 8,000+ user university platform
+- Autonomous Research Execution Agent: https://github.com/prabhavjain2004/Autonomous-Research-Execution-Agent
+- AI Interviewer System: https://github.com/prabhavjain2004/ai-interviewer
+- CDAS.ai (Conversational Data Analysis System): https://github.com/prabhavjain2004/Conversational-Data-Analysis-System

@@ -195,9 +195,9 @@ export default function Projects() {
                 transition={{ duration: 0.25 }}
                 className="absolute inset-0 flex flex-col"
               >
-                <div className="relative h-[190px] border-b border-gray-900 overflow-hidden bg-[radial-gradient(circle_at_1px_1px,rgba(255,255,255,0.08)_1px,transparent_0)] [background-size:18px_18px]">
-                  <div className="absolute inset-x-0 top-0 z-[5] h-12 bg-gradient-to-b from-[#0a0a0a] to-transparent" />
-                  <div className="absolute inset-x-0 bottom-0 z-[5] h-8 bg-gradient-to-t from-[#0a0a0a] to-transparent" />
+                <div className="relative h-[190px] border-b border-gray-900 overflow-hidden bg-[radial-gradient(circle_at_1px_1px,rgba(255,255,255,0.08)_1px,transparent_0)] bg-size-[18px_18px]">
+                  <div className="absolute inset-x-0 top-0 z-5 h-12 bg-linear-to-b from-[#0a0a0a] to-transparent" />
+                  <div className="absolute inset-x-0 bottom-0 z-5 h-8 bg-linear-to-t from-[#0a0a0a] to-transparent" />
                   <span className="absolute top-4 left-5 z-10 font-mono text-[10px] uppercase tracking-widest text-accent">
                     {activeProject.year} — {activeProject.hasArchitecture ? "Architecture" : "Stack"}
                   </span>
@@ -236,7 +236,7 @@ export default function Projects() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             onClick={closeProject}
-            className="fixed inset-0 z-[100] bg-black/95 backdrop-blur-md flex items-center justify-center p-6 md:p-12 cursor-zoom-out"
+            className="fixed inset-0 z-100 bg-black/95 backdrop-blur-md flex items-center justify-center p-6 md:p-12 cursor-zoom-out"
           >
               <motion.div 
                 initial={{ scale: 0.95, opacity: 0, y: 20 }}
