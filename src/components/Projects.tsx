@@ -235,7 +235,7 @@ export default function Projects() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             onClick={closeProject}
-            className="fixed inset-0 z-100 bg-black/95 backdrop-blur-md flex items-center justify-center p-6 md:p-12 cursor-zoom-out"
+            className="fixed inset-0 z-100 bg-black/95 backdrop-blur-md flex items-center justify-center p-0 md:p-12 cursor-zoom-out"
           >
               <motion.div 
                 initial={{ scale: 0.95, opacity: 0, y: 20 }}
@@ -259,13 +259,13 @@ export default function Projects() {
                     first.focus();
                   }
                 }}
-                className="relative bg-[#080808] border border-gray-900 w-full max-w-4xl max-h-[90vh] overflow-y-auto rounded-[2rem] p-8 md:p-16 cursor-default scrollbar-hide selection:bg-accent selection:text-black"
+                className="relative bg-[#080808] border border-gray-900 w-full max-w-4xl h-dvh md:h-auto max-h-dvh md:max-h-[90vh] overflow-y-auto rounded-none md:rounded-[2rem] px-5 py-8 md:p-16 cursor-default scrollbar-hide selection:bg-accent selection:text-black"
               >
                 <button 
                   ref={closeButtonRef}
                   onClick={closeProject}
                   aria-label="Close case study"
-                  className="absolute top-8 right-8 text-gray-400 hover:text-white transition-colors z-20"
+                  className="absolute top-3 right-3 md:top-8 md:right-8 inline-flex h-11 w-11 items-center justify-center text-gray-400 hover:text-white transition-colors z-20"
                 >
                   <X size={32} />
                 </button>
@@ -371,16 +371,16 @@ export default function Projects() {
                       whileInView={{ opacity: 1, scale: 1 }}
                       viewport={{ once: true }}
                       transition={{ delay: 0.7 }}
-                      className="bg-[#050505] border border-gray-900 rounded-3xl p-6 md:p-12 overflow-hidden"
+                      className="bg-[#050505] md:border border-gray-900 md:rounded-3xl -mx-5 px-5 py-6 md:mx-0 md:p-12 overflow-hidden"
                     >
                       <h4 className="text-xs font-mono uppercase tracking-[0.3em] text-gray-400 mb-12 border-b border-gray-900 pb-2 w-fit">System Architecture</h4>
                       <div className="w-full overflow-x-auto pb-4 scrollbar-hide">
-                        <div className="min-w-[600px]">
+                        <div className="min-w-[720px] md:min-w-[600px]">
                           {getDiagram(selectedProject.id)}
                         </div>
                       </div>
-                      <div className="md:hidden text-xs font-mono text-gray-400 mt-4 text-center">
-                        Swipe to explore architecture →
+                      <div className="md:hidden text-xs font-mono text-gray-400 mt-2 text-center">
+                        Swipe sideways to see the full diagram →
                       </div>
                     </motion.section>
                   )}
