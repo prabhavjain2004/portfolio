@@ -52,7 +52,7 @@ export default function CustomCursor() {
 
   return (
     <motion.div
-      className="fixed top-0 left-0 bg-white rounded-full pointer-events-none z-[100] mix-blend-difference"
+      className="fixed top-0 left-0 bg-white rounded-full pointer-events-none z-100 mix-blend-difference"
       animate={{
         x: mousePosition.x - (isHovering ? 40 : 10),
         y: mousePosition.y - (isHovering ? 40 : 10),

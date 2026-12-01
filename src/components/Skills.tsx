@@ -138,7 +138,7 @@ export default function Skills() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             onClick={() => setSelectedImage(null)}
-            className="fixed inset-0 z-[100] bg-black/90 backdrop-blur-sm flex items-center justify-center p-6 cursor-zoom-out"
+            className="fixed inset-0 z-100 bg-black/90 backdrop-blur-sm flex items-center justify-center p-6 cursor-zoom-out"
           >
             <motion.div 
               initial={{ scale: 0.9, opacity: 0 }}
@@ -156,7 +156,7 @@ export default function Skills() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img 
                 src={selectedImage} 
-                alt="Certificate" 
+                alt={`${certifications.find((c) => c.image === selectedImage)?.name ?? "Certificate"} certificate, awarded to Prabhav Jain`} loading="lazy" 
                 className="w-full h-auto rounded-lg shadow-2xl border border-gray-800"
               />
             </motion.div>

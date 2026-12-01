@@ -46,13 +46,16 @@ export default function About() {
             onMouseLeave={() => setIsHovering(false)}
             onTouchStart={() => setIsHovering(true)}
             onTouchEnd={() => setIsHovering(false)}
-            className="mb-12 relative w-full aspect-[4/5] md:aspect-video lg:aspect-[3/4] overflow-hidden bg-[#050505] md:cursor-none rounded-3xl"
+            className="mb-12 relative w-full aspect-4/5 md:aspect-video lg:aspect-[3/4] overflow-hidden bg-[#050505] md:cursor-none rounded-3xl"
           >
             {/* The Grayscale Base */}
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img 
               src="/portrait.jpg" 
-              alt="Prabhav Jain" 
+              alt="Portrait of Prabhav Jain, Agentic AI Engineer based in Bengaluru" 
+              width={434}
+              height={485}
+              fetchPriority="low"
               className="object-cover w-full h-full filter grayscale contrast-125 opacity-60 mix-blend-luminosity pointer-events-none"
             />
 
@@ -68,7 +71,8 @@ export default function About() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img 
                 src="/portrait.jpg" 
-                alt="Prabhav Jain" 
+                alt="" 
+                aria-hidden="true"
                 className="object-cover w-full h-full pointer-events-none"
               />
             </div>

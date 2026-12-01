@@ -15,14 +15,14 @@ export default function Hero() {
       </div>
 
       {/* Center massive typography */}
-      <div className="flex flex-col items-center justify-center flex-grow z-10 w-full relative">
+      <div className="flex flex-col items-center justify-center grow z-10 w-full relative">
         <motion.h1 
           initial={{ y: 100, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
           className="font-serif text-[18vw] md:text-[15vw] leading-[0.8] tracking-tighter text-center relative"
         >
-          <span className="italic block -ml-[5vw] md:-ml-[10vw]">PRABHAV</span>
+          <span className="italic block ml-[-5vw] md:-ml-[10vw]">PRABHAV</span>
           <span className="block ml-[5vw] md:ml-[10vw]">JAIN</span>
         </motion.h1>
 
