@@ -1,4 +1,3 @@
-import CustomCursor from "@/components/CustomCursor";
 import Hero from "@/components/Hero";
 import Nav from "@/components/Nav";
 import About from "@/components/About";
@@ -13,7 +12,6 @@ export default function Home() {
   return (
     <main id="main" className="min-h-dvh relative">
       <div className="bg-noise" />
-      <CustomCursor />
       <Nav />
       
       <Hero />
