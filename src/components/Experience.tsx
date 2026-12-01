@@ -58,7 +58,6 @@ export default function Experience() {
               <div className="md:col-span-4">
                 <h3 className="text-3xl font-serif text-white mb-2">
                   {exp.company}
-                  {exp.type && <span className="ml-3 text-xs font-mono border border-gray-800 px-2 py-0.5 rounded text-gray-400 uppercase vertical-middle align-middle">Intern</span>}
                 </h3>
                 <h4 className="text-sm font-sans text-gray-400">{exp.role}</h4>
               </div>
