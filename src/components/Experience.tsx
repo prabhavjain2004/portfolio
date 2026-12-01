@@ -26,7 +26,6 @@ const experiences = [
   {
     company: "TapNex (NexGen FC)",
     role: "AI Engineer",
-    type: "Intern",
     dates: "Jul 2025 – Nov 2025",
     bullets: [
       "Designed and shipped 4 production platforms (ticketing, registration, hostel meals, gaming café) as the sole engineer.",
