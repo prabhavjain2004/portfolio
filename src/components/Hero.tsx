@@ -43,7 +43,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.4, duration: 0.8 }}
             className="mt-6 max-w-xl text-lg font-light leading-relaxed text-gray-400 md:text-xl"
           >
-            I build <span className="text-white">multi-agent systems that survive production</span>: orchestrated with LangGraph, graded by evals, traced end-to-end and able to recover from failure. Currently shipping AI automation at Young Founders School.
+            I build <span className="text-white">multi-agent systems that survive production</span>: orchestrated with LangGraph, graded by evals, traced end-to-end and able to recover from failure.
           </motion.p>
 
           <motion.div
