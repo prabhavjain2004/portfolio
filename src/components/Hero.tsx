@@ -21,7 +21,7 @@ export default function Hero() {
               <span className="absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75 motion-safe:animate-ping" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-green-400" />
             </span>
-            Currently shipping AI systems at Young Founders School
+            Building autonomous systems
           </motion.p>
 
           <motion.h1
