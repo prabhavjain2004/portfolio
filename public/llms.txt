@@ -9,7 +9,7 @@
 
 ## Experience
 - Agentic AI Engineer Intern, AegisOps Techlabs (Nov 2025 – Apr 2026): multi-agent AI Ops system on LangGraph, FastAPI + SSE, pgvector RAG, Langfuse observability.
-- AI Engineer Intern, TapNex (NexGen FC) (Jul 2025 – Nov 2025): shipped 4 production platforms as sole engineer.
+- AI Engineer, TapNex (NexGen FC) (Jul 2025 – Nov 2025): shipped 4 production platforms as sole engineer.
 
 ## Education
 - B.Tech CSE (AIML), Jain (Deemed-to-be University), 2023 – present
