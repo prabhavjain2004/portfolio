@@ -46,7 +46,7 @@ export default function About() {
             onMouseLeave={() => setIsHovering(false)}
             onTouchStart={() => setIsHovering(true)}
             onTouchEnd={() => setIsHovering(false)}
-            className="mb-12 relative w-full aspect-4/5 md:aspect-video lg:aspect-[3/4] overflow-hidden bg-[#050505] md:cursor-none rounded-3xl"
+            className="mb-12 relative w-full aspect-4/5 md:aspect-video lg:aspect-[3/4] overflow-hidden bg-[#050505] rounded-3xl"
           >
             {/* The Grayscale Base */}
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -78,7 +78,7 @@ export default function About() {
             </div>
 
             <div className="absolute bottom-4 left-4 z-20 pointer-events-none">
-              <span className="text-[10px] font-mono text-white/50 uppercase tracking-widest">Fig 01. — Agentic Systems</span>
+              <span className="text-xs font-mono text-white/50 uppercase tracking-widest">Fig 01. — Agentic Systems</span>
             </div>
           </div>
 

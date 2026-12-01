@@ -37,15 +37,15 @@ export default function Footer() {
         
         <div className="flex flex-col items-center md:items-start gap-1">
           <span className="text-lg font-serif text-white">Prabhav Jain</span>
-          <span className="text-xs font-mono uppercase tracking-widest text-gray-500">Agentic AI Engineer</span>
+          <span className="text-xs font-mono uppercase tracking-widest text-gray-400">Agentic AI Engineer</span>
         </div>
         
         <div className="flex items-center gap-8">
-          <a href="https://github.com/prabhavjain2004" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors">
+          <a href="https://github.com/prabhavjain2004" target="_blank" rel="noopener noreferrer" className="inline-flex h-11 w-11 items-center justify-center text-gray-400 hover:text-white transition-colors">
             <Github />
             <span className="sr-only">GitHub</span>
           </a>
-          <a href="https://www.linkedin.com/in/prabhavjain2004" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors">
+          <a href="https://www.linkedin.com/in/prabhavjain2004" target="_blank" rel="noopener noreferrer" className="inline-flex h-11 w-11 items-center justify-center text-gray-400 hover:text-white transition-colors">
             <Linkedin />
             <span className="sr-only">LinkedIn</span>
           </a>

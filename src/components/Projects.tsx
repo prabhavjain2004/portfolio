@@ -198,7 +198,7 @@ export default function Projects() {
                 <div className="relative h-[190px] border-b border-gray-900 overflow-hidden bg-[radial-gradient(circle_at_1px_1px,rgba(255,255,255,0.08)_1px,transparent_0)] bg-size-[18px_18px]">
                   <div className="absolute inset-x-0 top-0 z-5 h-12 bg-linear-to-b from-[#0a0a0a] to-transparent" />
                   <div className="absolute inset-x-0 bottom-0 z-5 h-8 bg-linear-to-t from-[#0a0a0a] to-transparent" />
-                  <span className="absolute top-4 left-5 z-10 font-mono text-[10px] uppercase tracking-widest text-accent">
+                  <span className="absolute top-4 left-5 z-10 font-mono text-xs uppercase tracking-widest text-accent">
                     {activeProject.year} — {activeProject.hasArchitecture ? "Architecture" : "Stack"}
                   </span>
                   {activeProject.hasArchitecture ? (
@@ -208,7 +208,7 @@ export default function Projects() {
                   ) : (
                     <div className="absolute inset-0 px-5 pt-10 flex flex-wrap content-start gap-2">
                       {activeProject.tech.map((tag) => (
-                        <span key={tag} className="px-3 py-1 rounded-full border border-gray-800 font-mono text-[10px] uppercase tracking-widest text-gray-400">
+                        <span key={tag} className="px-3 py-1 rounded-full border border-gray-800 font-mono text-xs uppercase tracking-widest text-gray-400">
                           {tag}
                         </span>
                       ))}
@@ -219,7 +219,7 @@ export default function Projects() {
                 <div className="flex-1 p-5 flex flex-col justify-between">
                   <div className="flex items-baseline gap-3">
                     <span className="font-serif italic text-5xl text-white leading-none">{activeProject.stat.value}</span>
-                    <span className="font-mono text-[10px] uppercase tracking-widest text-gray-400">{activeProject.stat.label}</span>
+                    <span className="font-mono text-xs uppercase tracking-widest text-gray-400">{activeProject.stat.label}</span>
                   </div>
                   <p className="text-xs font-light text-gray-400 leading-relaxed line-clamp-2">{activeProject.tagline}</p>
                 </div>
@@ -335,7 +335,7 @@ export default function Projects() {
                     transition={{ delay: 0.38 }}
                     className="mb-12 p-6 rounded-2xl border border-accent/30 bg-accent/5 flex flex-col sm:flex-row items-start sm:items-center gap-4"
                   >
-                    <span className="text-accent font-mono text-[11px] uppercase tracking-widest px-3 py-1 rounded-full border border-accent/40 shrink-0">
+                    <span className="text-accent font-mono text-xs uppercase tracking-widest px-3 py-1 rounded-full border border-accent/40 shrink-0">
                       Production SLA
                     </span>
                     <p className="text-white font-sans text-sm md:text-base leading-relaxed">
@@ -360,7 +360,7 @@ export default function Projects() {
                         viewport={{ once: true }}
                         transition={{ delay: 0.4 + idx * 0.1 }}
                       >
-                        <h4 className="text-[10px] font-mono uppercase tracking-[0.3em] text-accent/80 mb-6 border-b border-gray-900 pb-2 w-fit">{section.title}</h4>
+                        <h4 className="text-xs font-mono uppercase tracking-[0.3em] text-accent/80 mb-6 border-b border-gray-900 pb-2 w-fit">{section.title}</h4>
                         <p className="text-gray-300 font-light leading-relaxed text-lg md:text-xl">{section.content}</p>
                       </motion.section>
                     ))}
@@ -374,13 +374,13 @@ export default function Projects() {
                       transition={{ delay: 0.7 }}
                       className="bg-[#050505] border border-gray-900 rounded-3xl p-6 md:p-12 overflow-hidden"
                     >
-                      <h4 className="text-[10px] font-mono uppercase tracking-[0.3em] text-gray-400 mb-12 border-b border-gray-900 pb-2 w-fit">System Architecture</h4>
+                      <h4 className="text-xs font-mono uppercase tracking-[0.3em] text-gray-400 mb-12 border-b border-gray-900 pb-2 w-fit">System Architecture</h4>
                       <div className="w-full overflow-x-auto pb-4 scrollbar-hide">
                         <div className="min-w-[600px]">
                           {getDiagram(selectedProject.id)}
                         </div>
                       </div>
-                      <div className="md:hidden text-[10px] font-mono text-gray-500 mt-4 text-center">
+                      <div className="md:hidden text-xs font-mono text-gray-400 mt-4 text-center">
                         Swipe to explore architecture →
                       </div>
                     </motion.section>
@@ -393,10 +393,10 @@ export default function Projects() {
                       viewport={{ once: true }}
                       transition={{ delay: 0.8 }}
                     >
-                      <h4 className="text-[10px] font-mono uppercase tracking-[0.3em] text-gray-400 mb-8 border-b border-gray-900 pb-2 w-fit">Tech Stack</h4>
+                      <h4 className="text-xs font-mono uppercase tracking-[0.3em] text-gray-400 mb-8 border-b border-gray-900 pb-2 w-fit">Tech Stack</h4>
                       <div className="flex flex-wrap gap-3">
                         {selectedProject.tech.map((tag, i) => (
-                          <span key={i} className="text-[11px] font-mono text-gray-400 border border-gray-800 px-4 py-2 rounded-full hover:border-accent/30 hover:text-white transition-colors cursor-default bg-gray-900/30">{tag}</span>
+                          <span key={i} className="text-xs font-mono text-gray-400 border border-gray-800 px-4 py-2 rounded-full hover:border-accent/30 hover:text-white transition-colors cursor-default bg-gray-900/30">{tag}</span>
                         ))}
                       </div>
                     </motion.section>
@@ -407,7 +407,7 @@ export default function Projects() {
                       viewport={{ once: true }}
                       transition={{ delay: 0.9 }}
                     >
-                      <h4 className="text-[10px] font-mono uppercase tracking-[0.3em] text-gray-400 mb-8 border-b border-gray-900 pb-2 w-fit">Impact Metrics</h4>
+                      <h4 className="text-xs font-mono uppercase tracking-[0.3em] text-gray-400 mb-8 border-b border-gray-900 pb-2 w-fit">Impact Metrics</h4>
                       <ul className="space-y-4">
                         {selectedProject.metrics.map((metric, i) => (
                           <li key={i} className="text-sm md:text-base font-light text-gray-400 flex items-start gap-4 group">
