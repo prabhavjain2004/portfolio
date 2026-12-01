@@ -7,9 +7,6 @@
 - GitHub: https://github.com/prabhavjain2004
 - LinkedIn: https://www.linkedin.com/in/prabhavjain2004
 
-## Current role
-- AI Generalist Intern, Young Founders School (Jul 2026 – present)
-
 ## Experience
 - Agentic AI Engineer Intern, AegisOps Techlabs (Nov 2025 – Apr 2026): multi-agent AI Ops system on LangGraph, FastAPI + SSE, pgvector RAG, Langfuse observability.
 - AI Engineer Intern, TapNex (NexGen FC) (Jul 2025 – Nov 2025): shipped 4 production platforms as sole engineer.

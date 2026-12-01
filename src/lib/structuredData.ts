@@ -42,10 +42,6 @@ export function buildStructuredData() {
           addressLocality: "Bengaluru",
           addressCountry: "IN",
         },
-        worksFor: {
-          "@type": "Organization",
-          name: "Young Founders School",
-        },
         alumniOf: {
           "@type": "CollegeOrUniversity",
           name: "Jain (Deemed-to-be University)",
