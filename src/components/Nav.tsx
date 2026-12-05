@@ -1,14 +1,16 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { motion, useScroll, useSpring } from "framer-motion";
 
 const links = [
-  { href: "#about", label: "About" },
-  { href: "#process", label: "Process" },
-  { href: "#experience", label: "Experience" },
-  { href: "#projects", label: "Work" },
-  { href: "#skills", label: "Stack" },
+  { href: "/#about", label: "About" },
+  { href: "/#process", label: "Process" },
+  { href: "/#experience", label: "Experience" },
+  { href: "/#projects", label: "Work" },
+  { href: "/#skills", label: "Stack" },
+  { href: "/under-the-hood", label: "Under the Hood" },
 ];
 
 export default function Nav() {
@@ -29,21 +31,21 @@ export default function Nav() {
         scrolled ? "bg-black/70 backdrop-blur-xl border-b border-white/10" : "bg-transparent"
       }`}
     >
-      <nav aria-label="Primary" className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6 md:px-12">
-        <a href="#top" className="font-serif text-xl tracking-tight text-white">
+      <nav aria-label="Primary" className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-6 md:px-12">
+        <a href="/#top" className="font-serif text-xl tracking-tight text-white">
           PJ<span className="text-accent">.</span>
         </a>
-        <ul className="hidden items-center gap-8 md:flex">
+        <ul className="flex items-center gap-5 lg:gap-8">
           {links.map((l) => (
-            <li key={l.href}>
-              <a href={l.href} className="font-mono text-xs uppercase tracking-widest text-gray-400 transition-colors hover:text-white">
+            <li key={l.href} className={l.href === "/under-the-hood" ? "" : "hidden md:block"}>
+              <Link href={l.href} className="whitespace-nowrap font-mono text-xs uppercase tracking-widest text-gray-400 transition-colors hover:text-white">
                 {l.label}
-              </a>
+              </Link>
             </li>
           ))}
         </ul>
         <a
-          href="#contact"
+          href="/#contact"
           className="inline-flex min-h-11 items-center rounded-full bg-accent px-5 font-mono text-xs uppercase tracking-widest text-black transition-colors hover:bg-white"
         >
           Let&apos;s talk
