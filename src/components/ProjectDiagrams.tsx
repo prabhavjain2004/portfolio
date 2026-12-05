@@ -268,3 +268,15 @@ export const CDASArchitecture = () => (
 
 
 
+
+const diagrams: Record<string, () => React.JSX.Element> = {
+  "ai-training-placement": AITrainingPlacementArchitecture,
+  "research-agent": ResearchArchitecture,
+  "ai-interviewer": InterviewArchitecture,
+  cdas: CDASArchitecture,
+};
+
+export default function ProjectDiagram({ id }: { id: string }) {
+  const Diagram = diagrams[id];
+  return Diagram ? <Diagram /> : null;
+}

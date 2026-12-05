@@ -19,3 +19,12 @@
 - Autonomous Research Execution Agent: https://github.com/prabhavjain2004/Autonomous-Research-Execution-Agent
 - AI Interviewer System: https://github.com/prabhavjain2004/ai-interviewer
 - CDAS.ai (Conversational Data Analysis System): https://github.com/prabhavjain2004/Conversational-Data-Analysis-System
+
+## Pages
+- Case study: https://www.prabhavjain.tech/work/ai-training-placement
+- Case study: https://www.prabhavjain.tech/work/tapnex
+- Case study: https://www.prabhavjain.tech/work/limp
+- Case study: https://www.prabhavjain.tech/work/research-agent
+- Case study: https://www.prabhavjain.tech/work/ai-interviewer
+- Case study: https://www.prabhavjain.tech/work/cdas
+- Under the Hood (writing): https://www.prabhavjain.tech/under-the-hood
