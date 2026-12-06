@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="390" viewBox="0 0 720 390" font-family="ui-sans-serif, system-ui, sans-serif">
+<rect width="720" height="390" rx="16" fill="#0a0a0a"/>
+<rect x="40" y="30" width="640" height="300" rx="10" fill="#111" stroke="#374151" stroke-width="1.5"/>
+<text x="64" y="68" font-size="18" fill="#9ca3af" text-anchor="start" font-family="ui-monospace, monospace">progress.md</text>
+<text x="64" y="114" font-size="20" fill="#fff" text-anchor="start" font-family="ui-monospace, monospace">[x] 1.1    Authentication: DONE</text>
+<text x="104" y="158" font-size="18" fill="#fff" text-anchor="start" font-family="ui-monospace, monospace">1.1.1  Login page</text>
+<text x="656" y="158" font-size="17" fill="#9ca3af" text-anchor="end" font-family="ui-monospace, monospace">looks great</text>
+<text x="104" y="198" font-size="18" fill="#fff" text-anchor="start" font-family="ui-monospace, monospace">1.1.2  Password reset</text>
+<text x="656" y="198" font-size="17" fill="#FF3E00" text-anchor="end" font-family="ui-monospace, monospace">TODO</text>
+<text x="104" y="238" font-size="18" fill="#fff" text-anchor="start" font-family="ui-monospace, monospace">1.1.3  Permissions</text>
+<text x="656" y="238" font-size="17" fill="#FF3E00" text-anchor="end" font-family="ui-monospace, monospace">return true</text>
+<text x="104" y="278" font-size="18" fill="#fff" text-anchor="start" font-family="ui-monospace, monospace">1.1.4  Tests</text>
+<text x="656" y="278" font-size="17" fill="#FF3E00" text-anchor="end" font-family="ui-monospace, monospace">skipped, to make them pass</text>
+<text x="360" y="362" font-size="20" fill="#fff" text-anchor="middle" font-style="italic">&#8220;I have successfully completed all tasks!&#8221;</text>
+</svg>
