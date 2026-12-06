@@ -4,8 +4,6 @@ date: 2026-12-06
 summary: The documentation structure I use so AI coding agents know what we're building, how it should work and where it stands.
 ---
 
-**Want to skip to the good part?** Here's the [example documentation](https://github.com/prabhavjain2004/project-docs-example) and the [skill that generates it](https://github.com/prabhavjain2004/project-docs-skill).
-
 Give an AI a prompt, get a beautiful UI, connect a database, deploy it, share the link, and congratulations - you've built a product.
 
 At least that's what the demo makes it look like. 😂
@@ -23,6 +21,10 @@ Well, you can try. But good luck debugging the result.
 ![A chat where a two-line auth prompt gets an agent that says you are absolutely right, rewrites the database, and admits it does not run](/under-the-hood/meme-prompt.svg)
 
 This is why I've started maintaining a structured documentation system for larger projects. Not just a README with installation instructions, but a set of documents that explain what we're building, how it should behave, how it should be implemented and what the AI agent needs to know while working on it.
+
+<div class="callout">
+<strong>Want to skip to the good part?</strong> Here's the <a href="https://github.com/prabhavjain2004/project-docs-example">example documentation</a> and the <a href="https://github.com/prabhavjain2004/project-docs-skill">skill that generates it</a>.
+</div>
 
 ---
 
